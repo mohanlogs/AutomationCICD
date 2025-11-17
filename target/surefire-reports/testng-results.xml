@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-08T19:12:57 IST" name="Suite" finished-at="2025-11-08T19:13:26 IST" duration-ms="29784">
+    <groups>
+      <group name="purchase">
+        <method signature="SubmitOrder.submitorder(java.util.HashMap)[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" name="submitorder" class="mohanTech.tests.SubmitOrder"/>
+      </group> <!-- purchase -->
+      <group name="loginerrorvalidation">
+        <method signature="ErrorValidationsTest.loginerror()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" name="loginerror" class="mohanTech.tests.ErrorValidationsTest"/>
+      </group> <!-- loginerrorvalidation -->
+    </groups>
+    <test started-at="2025-11-08T19:12:57 IST" name="Submit order" finished-at="2025-11-08T19:13:19 IST" duration-ms="22408">
+      <class name="mohanTech.tests.SubmitOrder">
+        <test-method is-config="true" signature="launchapplication()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:12:57 IST" name="launchapplication" finished-at="2025-11-08T19:13:06 IST" duration-ms="8991" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapplication -->
+        <test-method signature="submitorder(java.util.HashMap)[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:06 IST" name="submitorder" data-provider="getData" finished-at="2025-11-08T19:13:13 IST" duration-ms="6784" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Pass@1234, email=monsun@gmail.com, productName=ZARA COAT 3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:13 IST" name="teardown" finished-at="2025-11-08T19:13:13 IST" duration-ms="75" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchapplication()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:13 IST" name="launchapplication" finished-at="2025-11-08T19:13:14 IST" duration-ms="1018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapplication -->
+        <test-method signature="submitorder(java.util.HashMap)[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:14 IST" name="submitorder" data-provider="getData" finished-at="2025-11-08T19:13:17 IST" duration-ms="2918" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Pass@1234, email=monsun1@gmail.com, productName=ADIDAS ORIGINAL}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitorder -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:17 IST" name="teardown" finished-at="2025-11-08T19:13:17 IST" duration-ms="97" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchapplication()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:17 IST" name="launchapplication" finished-at="2025-11-08T19:13:18 IST" duration-ms="1029" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapplication -->
+        <test-method signature="orderconformation()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:18 IST" name="orderconformation" finished-at="2025-11-08T19:13:19 IST" depends-on-methods="mohanTech.tests.SubmitOrder.submitorder" duration-ms="788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderconformation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:mohanTech.tests.SubmitOrder@58e1d9d]" started-at="2025-11-08T19:13:19 IST" name="teardown" finished-at="2025-11-08T19:13:19 IST" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- mohanTech.tests.SubmitOrder -->
+    </test> <!-- Submit order -->
+    <test started-at="2025-11-08T19:13:19 IST" name="Errror validations" finished-at="2025-11-08T19:13:26 IST" duration-ms="7035">
+      <class name="mohanTech.tests.ErrorValidationsTest">
+        <test-method is-config="true" signature="launchapplication()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:19 IST" name="launchapplication" finished-at="2025-11-08T19:13:20 IST" duration-ms="1048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapplication -->
+        <test-method signature="loginerror()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:20 IST" name="loginerror" finished-at="2025-11-08T19:13:21 IST" duration-ms="553" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginerror -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:21 IST" name="teardown" finished-at="2025-11-08T19:13:21 IST" duration-ms="83" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="launchapplication()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:21 IST" name="launchapplication" finished-at="2025-11-08T19:13:22 IST" duration-ms="1245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchapplication -->
+        <test-method signature="producterrorvalidation()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:22 IST" name="producterrorvalidation" finished-at="2025-11-08T19:13:26 IST" duration-ms="4019" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- producterrorvalidation -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:mohanTech.tests.ErrorValidationsTest@54e041a4]" started-at="2025-11-08T19:13:26 IST" name="teardown" finished-at="2025-11-08T19:13:26 IST" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- mohanTech.tests.ErrorValidationsTest -->
+    </test> <!-- Errror validations -->
+  </suite> <!-- Suite -->
+</testng-results>
