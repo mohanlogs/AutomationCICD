@@ -37,6 +37,7 @@ public class SubmitOrder extends BaseTests {
 		CartPage orderconfirm =payment.submitpayment();
 		//OrderConfirmation page
 		//orderconfirm.confirmorder();
+		//Order CICD
 		Assert.assertTrue(orderconfirm.confirmorder().equalsIgnoreCase("Thankyou for the order."));
 		
 		
